@@ -8,3 +8,4 @@ Carnations (Dianthus caryophyllus) have been cultivated for over 2,000 years. Th
 Narra is the name of the Philippines' national tree, valued for termite-resistant hardwood used in furniture.
 Largest seed: The coco de mer (Lodoicea maldivica) can weigh over 40 pounds.
 Largest single flower: Rafflesia arnoldii produces a bloom over 3 feet wide.
+Fastest-growing plants: Some bamboos can grow ~91 cm (35 in) per day.
