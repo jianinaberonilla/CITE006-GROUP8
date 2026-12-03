@@ -5,7 +5,7 @@ Watermeal plants are so small that they float freely and do not develop traditio
 
 Neon mushroom is found on Mount Makiling, this bioluminescent fungus glows green in the dark.
 
-Carnations (Dianthus caryophyllus) have been cultivated for over 2,000 years. The genus name Dianthus comes from Greek words meaning "divine flower."
+Carnations (Dianthus caryophyllus) have been cultivated for over 2,000 years. The genus name Dianthus comes from Greek words meaning "divine flower." Carnations are valued as cut flowers and are available in many colors, including white, pink, red, and purple.
 
 Narra is the name of the Philippines' national tree, valued for termite-resistant hardwood used in furniture.
 Largest seed: The coco de mer (Lodoicea maldivica) can weigh over 40 pounds.
