@@ -6,3 +6,4 @@ Neon mushroom is found on Mount Makiling, this bioluminescent fungus glows green
 Carnations (Dianthus caryophyllus) have been cultivated for over 2,000 years. The genus name Dianthus comes from Greek words meaning "divine flower."
 
 Narra is the name of the Philippines' national tree, valued for termite-resistant hardwood used in furniture.
+Largest seed: The coco de mer (Lodoicea maldivica) can weigh over 40 pounds.
