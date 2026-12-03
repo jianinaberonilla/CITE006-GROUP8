@@ -1,2 +1,4 @@
 # CITE006-GROUP8
 The smallest flower in the world is the Watermeal (Wolffia spp.), measuring as little as 1 mm across, while the largest flower is the Rafflesia arnoldii, which can weigh 15 pounds and span 3 feet.
+
+Neon mushroom is found on Mount Makiling, this bioluminescent fungus glows green in the dark.
