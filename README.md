@@ -4,3 +4,5 @@ The smallest flower in the world is the Watermeal (Wolffia spp.), measuring as l
 Neon mushroom is found on Mount Makiling, this bioluminescent fungus glows green in the dark.
 
 Carnations (Dianthus caryophyllus) have been cultivated for over 2,000 years. The genus name Dianthus comes from Greek words meaning "divine flower."
+
+Narra is the name of the Philippines' national tree, valued for termite-resistant hardwood used in furniture.
