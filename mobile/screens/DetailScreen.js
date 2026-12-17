@@ -46,7 +46,7 @@ export default function DetailScreen({ navigation, route }) {
         </View>
       </ScrollView>
 
-      <Pressable style={styles.button} onPress={() => setWatered(true)}>
+      <Pressable style={[styles.button, watered && styles.buttonDone]} onPress={() => setWatered(true)}>
         <Text style={styles.buttonText}>{watered ? 'Watered ✓' : 'Mark as watered'}</Text>
       </Pressable>
     </SafeAreaView>
@@ -83,5 +83,6 @@ const styles = StyleSheet.create({
     backgroundColor: '#557535', borderRadius: 30, paddingVertical: 16,
     alignItems: 'center', marginHorizontal: 20, marginBottom: 12,
   },
+  buttonDone: { backgroundColor: '#8c9484' },
   buttonText: { color: '#fff', fontWeight: 'bold' },
 });
