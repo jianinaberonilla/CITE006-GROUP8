@@ -1,4 +1,6 @@
 # CITE006-GROUP8
+Figma Link: https://www.figma.com/proto/rhiKV4A7dRGhHwkXXkLETR/PlantPal?node-id=7-143&t=4ZE7RnKfTqn3livM-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=7%3A143
+
 The smallest flower in the world is the Watermeal (Wolffia spp.), measuring as little as 1 mm across, while the largest flower is the Rafflesia arnoldii, which can weigh 15 pounds and span 3 feet.
 
 Watermeal plants are so small that they float freely and do not develop traditional roots or stems.
