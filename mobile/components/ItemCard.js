@@ -11,7 +11,7 @@ export default function ItemCard({ name, location, status, icon, image, needsAtt
         <Text style={styles.name}>{name}</Text>
         <Text style={styles.location}>{location}</Text>
       </View>
-      <View style={styles.badge}>
+      <View style={[styles.badge, !needsAttention && styles.badgeLater]}>
         <Text style={styles.badgeText}>{status}</Text>
       </View>
     </View>
@@ -43,5 +43,6 @@ const styles = StyleSheet.create({
     paddingHorizontal: 12,
     paddingVertical: 6,
   },
+  badgeLater: { backgroundColor: '#8c9484' },
   badgeText: { color: '#fff', fontSize: 12, fontWeight: '600' },
 });
