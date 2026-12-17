@@ -18,6 +18,8 @@ const tabs = [
 
 export default function HomeScreen({ navigation }) {
   const due = plants.filter((p) => p.status === 'Today');
+  const hour = new Date().getHours();
+  const greeting = hour < 12 ? 'Good morning' : hour < 18 ? 'Good afternoon' : 'Good evening';
 
   return (
     <SafeAreaView style={styles.container}>
@@ -27,7 +29,7 @@ export default function HomeScreen({ navigation }) {
             <Text style={styles.avatarText}>S</Text>
           </View>
           <View>
-            <Text style={styles.greeting}>Good morning</Text>
+            <Text style={styles.greeting}>{greeting}</Text>
             <Text style={styles.user}>Sofia</Text>
           </View>
         </View>
